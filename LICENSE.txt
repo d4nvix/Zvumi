@@ -1,0 +1,44 @@
+Zvumi
+Copyright (c) 2026 d4nvix. All rights reserved.
+https://github.com/d4nvix/Zvumi
+
+ENGLISH
+
+Zvumi is proprietary software. It is not open source.
+
+You may install Zvumi and use it for free for personal, non-commercial purposes.
+
+Without written permission from the copyright holder you may not:
+- copy or reuse the code, design, logo, icon or other parts of Zvumi in another product;
+- change Zvumi or make versions based on it;
+- publish, sell, rent or redistribute Zvumi, changed or unchanged, or present it as your own;
+- decompile or unpack Zvumi to get its code, except where the law allows this regardless of this license.
+
+Sharing a link to the official download page is allowed.
+
+Parts of Zvumi made by other people stay under their own licenses: Electron and Chromium (see LICENSES.chromium.html in the Windows version), electron-updater, and the Google Sans, Inter and Onest fonts (SIL Open Font License). This license does not limit the rights those licenses give you.
+
+Themes and plugins published by users belong to their authors. SoundCloud, YouTube Music, Spotify, Deezer and Discord are trademarks of their owners. Zvumi is not affiliated with them. Music, covers and lyrics belong to their rights holders.
+
+Zvumi is provided "as is", without warranty of any kind. To the extent the law allows, the copyright holder is not liable for damages caused by its use.
+
+
+РУССКИЙ
+
+Zvumi является закрытой программой. Это не open source.
+
+Zvumi можно бесплатно устанавливать и использовать в личных некоммерческих целях.
+
+Без письменного разрешения правообладателя нельзя:
+- копировать и использовать код, дизайн, логотип, иконку и другие части Zvumi в другом продукте;
+- изменять Zvumi и делать версии на его основе;
+- публиковать, продавать, сдавать в аренду и распространять Zvumi, изменённый или нет, а также выдавать его за свой;
+- декомпилировать и распаковывать Zvumi ради его кода, кроме случаев, когда закон разрешает это независимо от лицензии.
+
+Делиться ссылкой на официальную страницу загрузки можно.
+
+Части Zvumi, сделанные другими людьми, остаются под своими лицензиями: Electron и Chromium (файл LICENSES.chromium.html в версии для Windows), electron-updater, шрифты Google Sans, Inter и Onest (SIL Open Font License). Права, которые дают эти лицензии, здесь не ограничиваются.
+
+Темы и плагины, выложенные пользователями, принадлежат их авторам. SoundCloud, YouTube Music, Spotify, Deezer и Discord являются товарными знаками их владельцев. Zvumi с ними не связан. Музыка, обложки и тексты песен принадлежат их правообладателям.
+
+Zvumi предоставляется «как есть», без каких-либо гарантий. В пределах, допустимых законом, правообладатель не отвечает за ущерб от его использования.

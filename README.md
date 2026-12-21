@@ -1,0 +1,81 @@
+# Zvumi
+
+<img src="docs/icon.png" width="128" alt="Zvumi icon">
+
+[English](#english) · [Русский](#русский)
+
+![Zvumi player](docs/player.jpg)
+
+## English
+
+Zvumi (called Veyra before version 4.0) is a music player for Windows and Android. You don't need an account and there are no ads. Type a song once and it searches SoundCloud, YouTube Music, Spotify and Deezer at the same time, then plays whatever you pick right in the app. The interface comes in English and Russian (Settings, Interface, Language).
+
+### Download
+
+Grab the latest build from [Releases](https://github.com/d4nvix/Zvumi/releases/latest). There's an installer for Windows, a zip if you'd rather not install anything, and an APK for Android.
+
+### What it does
+
+- One search box for SoundCloud, YouTube Music, Spotify and Deezer. Each result has a small icon showing where it came from, and you can turn platforms off.
+- Spotify and Deezer don't let other apps stream their audio, so Zvumi finds the same song on YouTube Music and plays that. If YouTube Music doesn't have it, it tries SoundCloud. It goes for the original upload and skips sped up versions and reuploads.
+- "My wave" keeps playing music in your taste with no end. You can switch it to favorites, new stuff, popular or discoveries. There's also radio built from your favorite artists, and a "For you" strip that pulls tracks from all four platforms.
+- Synced lyrics. If the timing is off, nudge it with `[` and `]`, or paste your own lyrics.
+- An equalizer with bass, vocals and treble sliders, plus presets, slowed, speed up, nightcore, reverb and 8D.
+- Themes and plugins. Each one has its own page with a preview. You can make your own (plugins only change the look, using CSS) and publish it to the community catalog.
+- Backgrounds: a lava lamp, gradients or the cover of the current track. The whole app can also pick up the cover's colors.
+- Find people by nickname and message them.
+- A mini player with volume, a visualizer, a vinyl mode for the cover, and search history.
+- On PC it can show what you're playing in Discord, and it has global hotkeys and track notifications.
+
+| Home | Search | Settings |
+| --- | --- | --- |
+| ![Home](docs/home.jpg) | ![Search](docs/search.jpg) | ![Settings](docs/settings.jpg) |
+
+<img src="docs/phone.jpg" width="480" alt="Zvumi on a phone">
+
+### Before you install
+
+- The installer isn't signed, so Windows SmartScreen will probably warn you the first time. Click "More info", then "Run anyway".
+- The APK isn't on Google Play, so Android will ask you to allow installs from this source.
+- On Android, YouTube tracks may pause when you minimize the app, and the equalizer does not affect them.
+- Zvumi doesn't host any music. Every track streams from the platform it's on.
+
+### Copyright
+
+© 2026 d4nvix. All rights reserved.
+
+Zvumi is free to use, but it is not open source. You may not copy, modify, sell or redistribute it without permission. Sharing a link to this page is fine. The full terms are in [LICENSE.txt](LICENSE.txt).
+
+## Русский
+
+Zvumi (до версии 4.0 назывался Veyra) это музыкальный плеер для Windows и Android. Регистрироваться не нужно, рекламы нет. Пишешь название один раз, и он ищет сразу на SoundCloud, YouTube Music, Spotify и Deezer, а выбранный трек играет прямо в приложении. Интерфейс на русском и английском (Настройки, Интерфейс, Язык).
+
+### Скачать
+
+Свежая сборка лежит в [Releases](https://github.com/d4nvix/Zvumi/releases/latest). Там установщик для Windows, zip для тех, кто не хочет ничего устанавливать, и APK для Android.
+
+### Что умеет
+
+- Одна строка поиска на SoundCloud, YouTube Music, Spotify и Deezer. У каждого результата значок площадки, лишние площадки можно выключить.
+- Spotify и Deezer не дают другим приложениям играть свой звук, поэтому Zvumi находит этот же трек на YouTube Music и включает его. Если там его нет, ищет на SoundCloud. Берёт оригинал, а sped up и перезаливы пропускает.
+- «Моя волна» играет музыку под твой вкус без конца. Её можно переключить на любимое, новое, популярное или открытия. Ещё есть радио по любимым исполнителям и лента «Для тебя» с треками со всех четырёх площадок.
+- Тексты песен с синхронизацией. Если строки опаздывают, подвинь их клавишами `[` и `]` или вставь свой текст.
+- Эквалайзер с ползунками басов, голоса и высоких, пресеты, slowed, speed up, nightcore, реверб и 8D.
+- Темы и плагины, у каждого своя страница с превью. Можно сделать свои (плагины меняют только внешний вид через CSS) и выложить в общий каталог.
+- Фоны: лава-лампа, градиенты или обложка текущего трека. Всё приложение может перекрашиваться в цвета обложки.
+- Можно найти человека по нику и написать ему.
+- Мини-плеер с громкостью, визуализатор, обложка-пластинка и история поиска.
+- На ПК показывает в Discord, что играет, работают глобальные горячие клавиши и уведомления о треке.
+
+### Перед установкой
+
+- У установщика нет подписи, поэтому Windows SmartScreen скорее всего предупредит при первом запуске. Нажми «Подробнее», потом «Выполнить в любом случае».
+- APK не из Google Play, Android попросит разрешить установку из этого источника.
+- На Android треки с YouTube могут вставать на паузу, когда сворачиваешь приложение, и эквалайзер на них не действует.
+- Сам Zvumi музыку не хранит. Каждый трек идёт с той площадки, где он лежит.
+
+### Авторские права
+
+© 2026 d4nvix. Все права защищены.
+
+Пользоваться Zvumi можно бесплатно, но это не open source. Копировать, менять, продавать и распространять приложение без разрешения нельзя. Делиться ссылкой на эту страницу можно. Полные условия в [LICENSE.txt](LICENSE.txt).
