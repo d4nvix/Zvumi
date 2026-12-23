@@ -21,6 +21,8 @@ Grab the latest build from [Releases](https://github.com/d4nvix/Zvumi/releases/l
 - "My wave" keeps playing music in your taste with no end. You can switch it to favorites, new stuff, popular or discoveries. There's also radio built from your favorite artists, and a "For you" strip that pulls tracks from all four platforms.
 - Synced lyrics. If the timing is off, nudge it with `[` and `]`, or paste your own lyrics.
 - An equalizer with bass, vocals and treble sliders, plus presets, slowed, speed up, nightcore, reverb and 8D.
+- Vocals off and karaoke. A slider mutes the vocals live while the lyrics fill the screen. It is not a neural network, so some songs keep an echo.
+- Section repeat, smooth transitions between songs, and lyric cards you can drop into a chat.
 - 119 themes in 16 styles: Windows 95, a terminal, a handheld console, comics, Material 3 and more. A rat, a cat or your own GIF dances at the bottom while music plays.
 - A look editor. The app stays live on screen while you change the background photo, colors, shapes, menu and font. There are 12 palettes and 8 pictures drawn for Zvumi, or use your own photo. The player has its own look, separate from the app, and you can save your own themes for both.
 - A marketplace with plugins. Every plugin has a live preview that shows what it does. You can make your own with sliders or CSS (plugins only change the look) and publish it for everyone.
@@ -70,6 +72,8 @@ Zvumi (до версии 4.0 назывался Veyra) это музыкальн
 - «Моя волна» играет музыку под твой вкус без конца. Её можно переключить на любимое, новое, популярное или открытия. Ещё есть радио по любимым исполнителям и лента «Для тебя» с треками со всех четырёх площадок.
 - Тексты песен с синхронизацией. Если строки опаздывают, подвинь их клавишами `[` и `]` или вставь свой текст.
 - Эквалайзер с ползунками басов, голоса и высоких, пресеты, slowed, speed up, nightcore, реверб и 8D.
+- Режим без голоса и караоке. Ползунок глушит голос на лету, а текст идёт на весь экран. Это не нейросеть, на части песен остаётся эхо.
+- Повтор куска песни, плавная смена песен и карточка со строчкой, которую можно кинуть в чат.
 - 119 тем в 16 стилях: Windows 95, терминал, карманная консоль, комикс, Material 3 и другие. Внизу экрана под музыку танцует крыса, кот или твоя гифка.
 - Редактор вида. Приложение остаётся живым на экране, а ты меняешь фото на фоне, цвета, формы, меню и шрифт. Внутри 12 палитр и 8 картинок, нарисованных для Zvumi, или ставь своё фото. У плеера свой вид отдельно от приложения, и свои темы можно сохранять для обоих.
 - Маркетплейс с плагинами. У каждого плагина живой показ того, что он делает. Свой можно собрать ползунками или на CSS (плагины меняют только внешний вид) и выложить для всех.
