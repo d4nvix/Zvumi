@@ -26,6 +26,8 @@ Grab the latest build from [Releases](https://github.com/d4nvix/Zvumi/releases/l
 - Your own face: 12 expressions in any color.
 - Backgrounds: a lava lamp, gradients or the cover of the current track. The whole app can also pick up the cover's colors.
 - Find people by username and send them messages, stickers, photos, GIFs and tracks that play right in the chat, or listen to the same music together.
+- Voice calls with people you already chat with. The sound goes straight between the two devices. Both of you need Zvumi open, and on some networks a call may not connect.
+- A list of people who like the same artists as you.
 - TikTok hits, new releases and 28 genres, refreshed every day.
 - Folders for saved songs, and import from Spotify, YouTube Music, Apple Music, Deezer, SoundCloud or a plain text list.
 - Playlists with cover art, a mini player with volume, a visualizer and a vinyl mode for the cover.
@@ -70,6 +72,8 @@ Zvumi (до версии 4.0 назывался Veyra) это музыкальн
 - Своё лицо: 12 выражений любого цвета.
 - Фоны: лава-лампа, градиенты или обложка текущего трека. Всё приложение может перекрашиваться в цвета обложки.
 - Можно найти человека по username, отправить ему сообщение, стикер, фото, гифку или трек, который играет прямо в чате, или слушать музыку вместе.
+- Звонки голосом тем, с кем уже переписываешься. Звук идёт напрямую между двумя устройствами. Zvumi должен быть открыт у обоих, а в некоторых сетях звонок может не соединиться.
+- Список людей, которым нравятся те же исполнители, что и тебе.
 - Хиты тиктока, новинки и 28 жанров, обновляются каждый день.
 - Папки для сохранённых песен и перенос музыки из Spotify, YouTube Music, Apple Music, Deezer, SoundCloud или обычным списком.
 - Плейлисты с обложками, мини-плеер с громкостью, визуализатор и обложка-пластинка.
