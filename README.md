@@ -8,7 +8,7 @@
 
 ## English
 
-Zvumi (called Veyra before version 4.0) is a music player for Windows and Android. You don't need an account and there are no ads. On first launch you can pick a nickname and a face, or skip that and just play music. Type a song once and it searches SoundCloud, YouTube Music, Spotify and Deezer at the same time, then plays whatever you pick right in the app. The interface comes in English and Russian (Settings, Interface, Language).
+Zvumi (called Veyra before version 4.0) is a music player for Windows and Android. You don't need an account and there are no ads. An account (a username and a password, no email) is only for chats and listening together, and you can skip it. Type a song once and it searches SoundCloud, YouTube Music, Spotify and Deezer at the same time, then plays whatever you pick right in the app. The interface comes in English and Russian (Settings, Interface, Language).
 
 ### Download
 
@@ -21,18 +21,21 @@ Grab the latest build from [Releases](https://github.com/d4nvix/Zvumi/releases/l
 - "My wave" keeps playing music in your taste with no end. You can switch it to favorites, new stuff, popular or discoveries. There's also radio built from your favorite artists, and a "For you" strip that pulls tracks from all four platforms.
 - Synced lyrics. If the timing is off, nudge it with `[` and `]`, or paste your own lyrics.
 - An equalizer with bass, vocals and treble sliders, plus presets, slowed, speed up, nightcore, reverb and 8D.
-- A marketplace with 18 themes, plugins and badges. Every plugin has a live preview that shows what it does. You can make your own themes and plugins (plugins only change the look, using CSS) and publish them for everyone.
-- Your own face: 12 expressions, any color, and a badge that sits next to your name in chats.
+- A look editor. The app stays live on screen while you change the background photo, colors, shapes, menu and font. There are 8 pictures drawn for Zvumi, or use your own photo, and you can save your own themes.
+- A marketplace with plugins. Every plugin has a live preview that shows what it does. You can write your own (plugins only change the look, using CSS) and publish it for everyone.
+- Your own face: 12 expressions in any color.
 - Backgrounds: a lava lamp, gradients or the cover of the current track. The whole app can also pick up the cover's colors.
-- Find people by nickname and message them, send stickers and tracks that play right in the chat, or listen to the same music together.
-- Genre tiles on the search page, playlists with cover art, a mini player with volume, a visualizer and a vinyl mode for the cover.
+- Find people by username and send them messages, stickers, photos, GIFs and tracks that play right in the chat, or listen to the same music together.
+- TikTok hits, new releases and 28 genres, refreshed every day.
+- Folders for saved songs, and import from Spotify, YouTube Music, Apple Music, Deezer, SoundCloud or a plain text list.
+- Playlists with cover art, a mini player with volume, a visualizer and a vinyl mode for the cover.
 - On PC it can show what you're playing in Discord, and it has global hotkeys and track notifications.
 
-| Home | Search | Marketplace |
+| Home | Look editor | Marketplace |
 | --- | --- | --- |
-| ![Home](docs/home.jpg) | ![Search](docs/search.jpg) | ![Marketplace](docs/market.jpg) |
+| ![Home](docs/home.jpg) | ![Look editor](docs/editor.jpg) | ![Marketplace](docs/market.jpg) |
 
-<img src="docs/phone.jpg" width="860" alt="Zvumi on a phone: first launch, home, a chat and the marketplace">
+<img src="docs/phone.jpg" width="860" alt="Zvumi on a phone: home, the look editor, a chat with a photo and search">
 
 ### Before you install
 
@@ -49,7 +52,7 @@ Zvumi is free to use, but it is not open source. You may not copy, modify, sell 
 
 ## Русский
 
-Zvumi (до версии 4.0 назывался Veyra) это музыкальный плеер для Windows и Android. Регистрироваться не нужно, рекламы нет. При первом запуске можно выбрать ник и лицо, а можно пропустить и сразу слушать музыку. Пишешь название один раз, и он ищет сразу на SoundCloud, YouTube Music, Spotify и Deezer, а выбранный трек играет прямо в приложении. Интерфейс на русском и английском (Настройки, Интерфейс, Язык).
+Zvumi (до версии 4.0 назывался Veyra) это музыкальный плеер для Windows и Android. Регистрироваться не нужно, рекламы нет. Аккаунт (username и пароль, без почты) нужен только для чатов и совместного прослушивания, его можно пропустить. Пишешь название один раз, и он ищет сразу на SoundCloud, YouTube Music, Spotify и Deezer, а выбранный трек играет прямо в приложении. Интерфейс на русском и английском (Настройки, Интерфейс, Язык).
 
 ### Скачать
 
@@ -62,11 +65,14 @@ Zvumi (до версии 4.0 назывался Veyra) это музыкальн
 - «Моя волна» играет музыку под твой вкус без конца. Её можно переключить на любимое, новое, популярное или открытия. Ещё есть радио по любимым исполнителям и лента «Для тебя» с треками со всех четырёх площадок.
 - Тексты песен с синхронизацией. Если строки опаздывают, подвинь их клавишами `[` и `]` или вставь свой текст.
 - Эквалайзер с ползунками басов, голоса и высоких, пресеты, slowed, speed up, nightcore, реверб и 8D.
-- Маркетплейс: 18 тем, плагины и значки. У каждого плагина живой показ того, что он делает. Можно сделать свои темы и плагины (плагины меняют только внешний вид через CSS) и выложить их для всех.
-- Своё лицо: 12 выражений, любой цвет и значок, который стоит рядом с именем в чатах.
+- Редактор вида. Приложение остаётся живым на экране, а ты меняешь фото на фоне, цвета, формы, меню и шрифт. Внутри 8 картинок, нарисованных для Zvumi, можно поставить своё фото и сохранить свою тему.
+- Маркетплейс с плагинами. У каждого плагина живой показ того, что он делает. Можно написать свой (плагины меняют только внешний вид через CSS) и выложить его для всех.
+- Своё лицо: 12 выражений любого цвета.
 - Фоны: лава-лампа, градиенты или обложка текущего трека. Всё приложение может перекрашиваться в цвета обложки.
-- Можно найти человека по нику, написать ему, отправить стикер или трек, который играет прямо в чате, или слушать музыку вместе.
-- Плитки жанров в поиске, плейлисты с обложками, мини-плеер с громкостью, визуализатор и обложка-пластинка.
+- Можно найти человека по username, отправить ему сообщение, стикер, фото, гифку или трек, который играет прямо в чате, или слушать музыку вместе.
+- Хиты тиктока, новинки и 28 жанров, обновляются каждый день.
+- Папки для сохранённых песен и перенос музыки из Spotify, YouTube Music, Apple Music, Deezer, SoundCloud или обычным списком.
+- Плейлисты с обложками, мини-плеер с громкостью, визуализатор и обложка-пластинка.
 - На ПК показывает в Discord, что играет, работают глобальные горячие клавиши и уведомления о треке.
 
 ### Перед установкой
